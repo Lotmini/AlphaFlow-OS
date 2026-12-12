@@ -89,7 +89,7 @@ Think of it as **your personal creative studio** powered by AI. You don't need t
 | **Commercialization prep** | v10.5.0 | License gates, team features, monitoring — coming soon |
 | **Commercial release** | v11.0.0 | Supported, SLA-backed, ready for production teams |
 
-**Right now:** You can use it free at `studio.lotmanit.com` (when deployed).  
+**Right now:** You can use it free at `studio.lotmini.com` (when deployed).  
 **Soon:** Commercial licenses for teams who need reliability, privacy, and support.
 
 ---
